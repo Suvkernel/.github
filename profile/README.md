@@ -27,6 +27,7 @@ in. It is used daily on PixelOS 17 and AOSPA.
 | [redwood-6.18-modules](https://github.com/Suvkernel/redwood-6.18-modules) | Vendor modules: display, GPU, audio, camera, video, Wi-Fi, data, securemsm and redwood drivers |
 | [redwood-6.18-devicetrees](https://github.com/Suvkernel/redwood-6.18-devicetrees) | SoC and redwood devicetrees (dtb and dtbo) |
 | [device_xiaomi_redwood-kernel-6.18](https://github.com/Suvkernel/device_xiaomi_redwood-kernel-6.18) | Prebuilt Image, modules, dtb and dtbo for ROM builds |
+| [device_xiaomi_redwood](https://github.com/Suvkernel/device_xiaomi_redwood/tree/seventeen) | Android device tree for PixelOS 17 (`seventeen`) |
 
 ## Install
 
