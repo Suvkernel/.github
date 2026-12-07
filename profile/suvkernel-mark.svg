@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1633"/>
+      <stop offset="1" stop-color="#1a3a7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- hexagon shell -->
+  <polygon points="512,198 762,342 762,630 512,774 262,630 262,342"
+           fill="none" stroke="#8ccfff" stroke-width="18" stroke-linejoin="round"/>
+  <!-- S from two arcs -->
+  <path d="M 622 392 A 110 110 0 1 0 512 486 A 110 110 0 1 1 402 580"
+        fill="none" stroke="#8ccfff" stroke-width="46" stroke-linecap="round"/>
+</svg>
