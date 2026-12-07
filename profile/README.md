@@ -14,7 +14,7 @@ in. It is used daily on PixelOS 17 and AOSPA.
 
 | | |
 |---|---|
-| Latest | [Suvkernel 4.3](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest) (Linux 6.18.66, build #96) |
+| Latest | [Suvkernel 4.4](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest) (Linux 6.18.66, build #101) |
 | Base | ACK `android17-6.18` + `android17-6.18-lts` |
 | Platform | Qualcomm common kernel and soc-repo drivers from 6.12 (built as modules) |
 | Root | Works with the KernelSU LKM for `android17-6.18` |
