@@ -10,11 +10,11 @@
 
 Suvkernel moves Qualcomm's lahaina/yupik platform from the 6.12 CLO kernel
 onto Android Common Kernel `android17-6.18`, with `android17-6.18-lts` merged
-in. It is used daily on PixelOS 17 and AOSPA.
+in. It is used daily on PixelOS 17 and AOSPA, and supports HyperOS 4 ports.
 
 | | |
 |---|---|
-| Latest | [Suvkernel 4.4](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest) (Linux 6.18.66, build #101) |
+| Latest | [Suvkernel 4.5](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest) (Linux 6.18.67, build #107) |
 | Base | ACK `android17-6.18` + `android17-6.18-lts` |
 | Platform | Qualcomm common kernel and soc-repo drivers from 6.12 (built as modules) |
 | Root | Works with the KernelSU LKM for `android17-6.18` |
@@ -33,7 +33,9 @@ in. It is used daily on PixelOS 17 and AOSPA.
 
 Download the zip from the [latest release](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest),
 check it against its `.sha256` file, and flash it as an AnyKernel3 zip. You
-need a ROM built for the 6.18 kernel: PixelOS 17 (`seventeen`) or AOSPA (`6.18`).
+need a ROM built for the 6.18 kernel: PixelOS 17 (`seventeen`), AOSPA (`6.18`) or a
+HyperOS 4 port. The same zip works on all of them: it detects HyperOS and adds the
+modules HyperOS needs only there.
 Don't flash it over a 5.4 ROM.
 
 ## Build
