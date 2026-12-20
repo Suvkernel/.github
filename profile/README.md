@@ -11,9 +11,9 @@
 Suvkernel moves Qualcomm's lahaina/yupik platform from its 5.4 and 6.12 CLO
 kernels onto current Android Common Kernels. Two kernels are maintained:
 
-| | Linux 6.18 (stable) | Linux 7.3 (testing) |
+| | Linux 6.18 (stable) | Linux 7.3 (stable beta) |
 |---|---|---|
-| Latest | [Suvkernel 4.9.1](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest) (6.18.68, build #141) | [Pre-releases](https://github.com/Suvkernel/redwood-7.3-kernel/releases) (7.3.5) |
+| Latest | [Suvkernel 4.9.1](https://github.com/Suvkernel/redwood-6.18-kernel/releases/latest) (6.18.68, build #141) | [Suvkernel 4.9 Stable Beta](https://github.com/Suvkernel/redwood-7.3-kernel/releases/latest) (7.3.5, build #69) |
 | Base | ACK `android17-6.18` + `android17-6.18-lts` | ACK `android18-7.3` + `android18-7.3-lts` |
 | Root | KernelSU LKM for `android17-6.18` | KernelSU-Next built in, SUSFS module |
 | ROMs | PixelOS 17, AOSPA, HyperOS 4 ports | PixelOS 17.2 (QPR2) |
